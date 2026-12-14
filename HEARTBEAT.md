@@ -4,4 +4,4 @@ Updated weekly by `.github/workflows/heartbeat.yml` to keep this public
 repo active, since GitHub disables scheduled workflows after 60 days
 without repository activity.
 
-Last heartbeat: 2026-12-07T17:57:41Z
+Last heartbeat: 2026-12-14T23:58:42Z
